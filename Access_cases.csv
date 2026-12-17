@@ -1,0 +1,11 @@
+id,role,actor,action,object,expected
+P01,client,C001,view_visits,C001,allow
+P02,client,C001,view_visits,C002,deny
+P03,reception,desk01,checkin,S001,allow
+P04,reception,desk01,checkin,S002,deny_expired
+P05,reception,desk01,export_all,clients,deny
+P06,manager,manager01,view_aggregates,monthly,allow
+P07,manager,manager01,view_visits,C002,deny
+P08,auditor,auditor01,read_metadata,audit_log,allow
+P09,auditor,auditor01,edit,audit_log,deny
+P10,admin,admin01,view_card,C001,deny_routine
